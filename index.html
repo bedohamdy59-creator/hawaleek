@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حوالييك ديليفري — الشروط وسياسة الخصوصية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FBF7F0;
+    --ink: #21301F;
+    --ink-soft: #4B5A46;
+    --accent: #2F6B3F;
+    --accent-deep: #1D4527;
+    --line: #DCD4C2;
+    --card: #FFFFFF;
+    --sand: #F2EAD8;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16201A;
+      --ink: #F1EEE4;
+      --ink-soft: #C3CBBC;
+      --accent: #6FBF7F;
+      --accent-deep: #8FD49B;
+      --line: #34412F;
+      --card: #1D2A20;
+      --sand: #223326;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16201A;
+    --ink: #F1EEE4;
+    --ink-soft: #C3CBBC;
+    --accent: #6FBF7F;
+    --accent-deep: #8FD49B;
+    --line: #34412F;
+    --card: #1D2A20;
+    --sand: #223326;
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    line-height: 1.9;
+    font-size: 16px;
+  }
+  header {
+    background: linear-gradient(160deg, var(--accent-deep), var(--accent));
+    color: #FBF7F0;
+    padding: 48px 24px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle at 85% 20%, rgba(255,255,255,0.12), transparent 45%);
+  }
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .brand {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 800;
+    font-size: clamp(28px, 6vw, 38px);
+    margin: 0 0 6px;
+  }
+  .brand span { color: #D9EFC9; }
+  .tagline {
+    margin: 0;
+    color: #E4F2DA;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .updated {
+    margin-top: 22px;
+    display: inline-block;
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+  }
+  nav.toc {
+    max-width: 760px;
+    margin: -22px auto 0;
+    padding: 0 24px;
+    position: relative;
+    z-index: 2;
+  }
+  .toc-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px;
+    box-shadow: 0 12px 30px -18px rgba(29,69,39,0.35);
+  }
+  .toc-card p {
+    margin: 0 0 10px;
+    font-weight: 700;
+    color: var(--ink);
+    font-family: 'Cairo', sans-serif;
+  }
+  .toc-card ol {
+    margin: 0;
+    padding-inline-start: 20px;
+    columns: 2;
+    gap: 18px;
+    font-size: 14px;
+  }
+  .toc-card li { margin-bottom: 6px; }
+  .toc-card a { color: var(--accent-deep); text-decoration: none; }
+  .toc-card a:hover { text-decoration: underline; }
+
+  main {
+    max-width: 760px;
+    margin: 40px auto 80px;
+    padding: 0 24px;
+  }
+  section {
+    margin-bottom: 38px;
+    scroll-margin-top: 20px;
+  }
+  section h2 {
+    font-family: 'Cairo', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent-deep);
+    border-bottom: 2px solid var(--sand);
+    padding-bottom: 10px;
+    margin: 0 0 14px;
+  }
+  section p, section li {
+    color: var(--ink-soft);
+    font-size: 15.5px;
+  }
+  section ul {
+    padding-inline-start: 20px;
+    margin: 10px 0;
+  }
+  section li { margin-bottom: 8px; }
+  strong { color: var(--ink); }
+  .divider {
+    text-align: center;
+    color: var(--ink-soft);
+    font-family: 'Cairo', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    margin: 56px 0 34px;
+    position: relative;
+  }
+  .divider::before, .divider::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 30%;
+    height: 1px;
+    background: var(--line);
+  }
+  .divider::before { right: 0; }
+  .divider::after { left: 0; }
+
+  .contact-card {
+    background: var(--sand);
+    border-radius: 14px;
+    padding: 22px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .contact-card div p { margin: 2px 0; }
+  .contact-card a.mail {
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  footer {
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 13px;
+    padding: 24px;
+  }
+  @media (max-width: 480px) {
+    .toc-card ol { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <p class="brand">حوالييك <span>ديليفري</span></p>
+    <p class="tagline">تطبيق توصيل طلبات لمطعم واحد — بدون دفع إلكتروني، الدفع كاش عند الاستلام</p>
+    <span class="updated">آخر تحديث: 26 سبتمبر 2026</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="toc-card">
+    <p>محتويات الصفحة</p>
+    <ol>
+      <li><a href="#terms">شروط الاستخدام</a></li>
+      <li><a href="#service">طبيعة الخدمة</a></li>
+      <li><a href="#accounts">حساب المستخدم</a></li>
+      <li><a href="#orders">الطلبات والدفع</a></li>
+      <li><a href="#conduct">سلوك المستخدم</a></li>
+      <li><a href="#cancel">إلغاء الطلبات</a></li>
+      <li><a href="#privacy">سياسة الخصوصية</a></li>
+      <li><a href="#data">البيانات التي نجمعها</a></li>
+      <li><a href="#use-of-data">كيف نستخدم هذه البيانات</a></li>
+      <li><a href="#sharing">مشاركة البيانات</a></li>
+      <li><a href="#storage">تخزين البيانات</a></li>
+      <li><a href="#rights">حقوقك</a></li>
+      <li><a href="#location">أذونات الموقع</a></li>
+      <li><a href="#delete-account">حذف الحساب والبيانات</a></li>
+      <li><a href="#contact">التواصل معنا</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+
+  <div class="divider" id="terms">شروط الاستخدام</div>
+
+  <section>
+    <h2>1. مقدمة</h2>
+    <p>باستخدامك لهذا التطبيق فإنك توافق على الالتزام بشروط الاستخدام الموضحة هنا. إذا كنت لا توافق على أي من هذه الشروط، يرجى عدم استخدام التطبيق.</p>
+  </section>
+
+  <section id="service">
+    <h2>2. طبيعة الخدمة</h2>
+    <p>يتيح التطبيق للمستخدمين طلب توصيل الطلبات من مطاعم وصيدليات وخدمات أخرى داخل المناطق المتاحة، بالإضافة إلى خدمات "اجيب أوردر من أي مكان" و"توصيل من شخص لشخص".</p>
+  </section>
+
+  <section id="accounts">
+    <h2>3. حساب المستخدم</h2>
+    <p>يلتزم المستخدم بتقديم بيانات صحيحة عند إنشاء الحساب (الاسم، رقم الهاتف، العنوان)، وهو المسؤول الوحيد عن الحفاظ على سرية بيانات الدخول الخاصة به وعن أي نشاط يتم من خلال حسابه.</p>
+  </section>
+
+  <section id="orders">
+    <h2>4. الطلبات والدفع</h2>
+    <p>يتم الدفع حاليًا نقدًا عند الاستلام. يحق للمطعم/الخدمة أو السائق رفض تنفيذ الطلب في حالات معينة (مثل عدم توفر المنتج أو تعذر الوصول للعنوان)، وفي هذه الحالة يتم إلغاء الطلب.</p>
+  </section>
+
+  <section id="conduct">
+    <h2>5. سلوك المستخدم</h2>
+    <p>يلتزم المستخدم بعدم إساءة استخدام التطبيق، بما في ذلك إنشاء طلبات وهمية، أو تقديم بيانات عنوان أو تواصل غير صحيحة، أو إساءة التعامل مع السائقين أو أصحاب الخدمات.</p>
+  </section>
+
+  <section id="cancel">
+    <h2>6. إلغاء الطلبات</h2>
+    <p>يمكن للمستخدم إلغاء الطلب طالما لم يبدأ تنفيذه بعد. بعد قبول الطلب من الخدمة/المطعم أو استلامه من السائق، قد لا يكون الإلغاء متاحًا.</p>
+  </section>
+
+  <section>
+    <h2>7. تعديل الشروط</h2>
+    <p>قد يتم تحديث هذه الشروط من وقت لآخر. استمرارك في استخدام التطبيق بعد أي تعديل يعني موافقتك على الشروط المحدّثة.</p>
+  </section>
+
+  <section>
+    <h2>8. إنهاء الحساب</h2>
+    <p>يحق للتطبيق تعليق أو إنهاء أي حساب يخالف هذه الشروط. كما يمكن للمستخدم حذف حسابه في أي وقت من خلال شاشة الملف الشخصي.</p>
+  </section>
+
+  <div class="divider" id="privacy">سياسة الخصوصية</div>
+
+  <section id="data">
+    <h2>البيانات التي نجمعها</h2>
+    <p>نقوم بجمع البيانات التالية لتقديم خدمة التوصيل:</p>
+    <ul>
+      <li><strong>الاسم ورقم الهاتف:</strong> لإنشاء الحساب والتواصل بخصوص الطلبات.</li>
+      <li><strong>العنوان والمنطقة:</strong> لتحديد مكان التوصيل وحساب سعر التوصيل.</li>
+      <li><strong>الموقع الجغرافي (Latitude/Longitude):</strong> عند تفعيله من المستخدم، لمساعدة السائق في الوصول للعنوان بدقة.</li>
+      <li><strong>بيانات الطلبات:</strong> تفاصيل المنتجات، الأسعار، الملاحظات، وحالة الطلب، لتنفيذ ومتابعة الطلبات وسجل الطلبات السابقة.</li>
+    </ul>
+  </section>
+
+  <section id="use-of-data">
+    <h2>كيف نستخدم هذه البيانات</h2>
+    <p>تُستخدم البيانات فقط في: إنشاء وإدارة حسابك، تنفيذ الطلبات وتوصيلها، حساب رسوم التوصيل، عرض سجل الطلبات، والتواصل معك بخصوص طلباتك عند الحاجة.</p>
+  </section>
+
+  <section id="sharing">
+    <h2>مشاركة البيانات</h2>
+    <p>يتم مشاركة بيانات الطلب (الاسم، رقم الهاتف، العنوان) فقط مع المطعم/الخدمة والسائق المسؤولَين عن تنفيذ الطلب المحدد، ولا تتم مشاركة بياناتك مع أي طرف آخر أو استخدامها لأغراض إعلانية.</p>
+  </section>
+
+  <section id="storage">
+    <h2>تخزين البيانات</h2>
+    <p>يتم تخزين البيانات باستخدام خدمات Firebase (Firestore و Firebase Authentication) التابعة لشركة Google، والتي توفر مستوى حماية معتمد لبيانات المستخدمين.</p>
+  </section>
+
+  <section id="rights">
+    <h2>حقوقك</h2>
+    <p>يمكنك في أي وقت تعديل بيانات حسابك (العنوان، المنطقة، كلمة المرور) من شاشة الملف الشخصي. كما يمكنك حذف حسابك نهائيًا وبياناتك الشخصية المرتبطة به من نفس الشاشة.</p>
+  </section>
+
+  <section id="location">
+    <h2>أذونات الموقع</h2>
+    <p>يطلب التطبيق إذن الوصول للموقع الجغرافي فقط عند اختيارك تحديد موقعك لتسهيل عملية التوصيل، ويمكنك رفض هذا الإذن ومتابعة استخدام التطبيق بإدخال العنوان يدويًا.</p>
+  </section>
+
+  <section id="delete-account">
+    <h2>حذف الحساب والبيانات</h2>
+    <p>يمكنك حذف حسابك في تطبيق حوالييك ديليفري وجميع بياناتك المرتبطة به بإحدى الطريقتين التاليتين:</p>
+
+    <h3 style="font-family:'Cairo', sans-serif; font-size:16px; color: var(--ink); margin: 18px 0 8px;">الطريقة الأولى: من داخل التطبيق</h3>
+    <ul>
+      <li>افتح تطبيق حوالييك ديليفري وسجّل الدخول بحسابك.</li>
+      <li>روح إلى شاشة <strong>"الملف الشخصي"</strong>.</li>
+      <li>اضغط على خيار <strong>"حذف الحساب"</strong> وأكّد العملية.</li>
+      <li>سيتم حذف حسابك وبياناتك فورًا.</li>
+    </ul>
+
+    <h3 style="font-family:'Cairo', sans-serif; font-size:16px; color: var(--ink); margin: 18px 0 8px;">الطريقة الثانية: عبر التواصل معنا</h3>
+    <p>لو تعذّر عليك الوصول للتطبيق، ابعتلنا طلب حذف حساب على البريد الإلكتروني أدناه من نفس رقم الهاتف المسجّل، وسيتم تنفيذ الطلب خلال مدة أقصاها 7 أيام عمل.</p>
+
+    <h3 style="font-family:'Cairo', sans-serif; font-size:16px; color: var(--ink); margin: 18px 0 8px;">ما الذي يتم حذفه</h3>
+    <ul>
+      <li>الاسم ورقم الهاتف وبيانات الحساب.</li>
+      <li>العناوين المحفوظة وبيانات الموقع.</li>
+      <li>سجل الطلبات السابقة المرتبط بحسابك.</li>
+    </ul>
+    <p>بعض بيانات الطلبات قد يتم الاحتفاظ بها لفترة محدودة إذا كان ذلك مطلوبًا لأغراض محاسبية أو قانونية، وذلك بمعزل عن حسابك الشخصي المحذوف.</p>
+  </section>
+
+  <section id="contact">
+    <h2>التواصل معنا</h2>
+    <div class="contact-card">
+      <div>
+        <p><strong>لأي استفسار بخصوص الشروط أو خصوصية بياناتك:</strong></p>
+        <p>bedohamdy59@gmail.com</p>
+      </div>
+      <a class="mail" href="mailto:bedohamdy59@gmail.com">راسلنا</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  حوالييك ديليفري — هذه الصفحة توضح شروط الاستخدام وسياسة الخصوصية الخاصة بالتطبيق.
+</footer>
+
+</body>
+</html>
